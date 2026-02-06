@@ -1,0 +1,142 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:#3A4F7A;
+    padding: 0;
+    margin: 0;
+}
+
+#a{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+    
+}
+
+.a-content{
+    padding: 50px;
+    text-align: center;
+    background-color: #EAF1FF;
+    border-radius: 30px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.a-content input{
+
+    padding: 6px 12px;
+    width: 50vh;
+    background-color: #9BB3E0;
+    border: none;
+    color: black;
+    font-size: 100%;
+
+}
+
+.a-content input::placeholder{
+    color: #4A4A4A;
+}
+
+.a-content h1{
+
+    color: #081f5c;
+    font-size: 250%;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-weight: bold;
+    padding-bottom: 25px;
+}
+
+.a-content button {
+
+    padding: 10px 12px;
+    width: 30vh;
+    background-color: #1F2A44;
+    color: #fff9f0;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+}
+
+.a-content button:hover {
+
+    background-color: #394b78;
+    color: ghostwhite;
+    border: none;
+}
+
+.a-content a{
+    text-decoration: none;
+    color: #5B7DB1;
+    font-size: 100%;
+}
+
+#t{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+
+}
+
+.t-content{
+    width: 70%;
+    padding: 40px;
+    background-color: #DEE8FF;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.t-content h1{
+
+    color: #081f5c;
+    font-size: 250%;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-weight: bold;
+    padding-bottom: 25px;
+}
+
+.t-content table{
+
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.t-content th{
+    
+    background-color: #1f2a44;
+    color: #ffffff;
+    padding: 14px;
+    text-align: left;
+    
+}
+
+.t-content td{
+
+    padding: 12px;
+    color: #1c2541;
+    background-color: #f5f8ff;
+}
+
+.t-content tr:nth-child(even) td{
+
+    background-color: #b4c9ff;
+}
+
+.t-content tr:hover td{
+
+    background-color: #d4e0ff;
+    transition: background-color 0.2s ease;
+}
+
+.t-content a{
+    text-decoration: none;
+    color: #5B7DB1;
+    font-size: 100%;
+}
